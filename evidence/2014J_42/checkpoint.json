@@ -1,0 +1,47 @@
+{
+  "spec": {
+    "cohort": "2014J",
+    "seed": 42,
+    "repetitions": 30,
+    "scenario": 701,
+    "inputs": {
+      "studentRegistration": "0d32676285372aaf2e7a80304e5b274b4fba24313e2ca4c04317225e1ec90170",
+      "studentInfo": "7e6f3e474a5eee00639d2a414a6c7e928745823c2d2c2563ca1780145f99b0d6",
+      "courses": "4f16eee7454b15e109b0a21a0e43be820e6846ed6f9301bb7feb5ab5ad737a75",
+      "studentVle": "52668253d876c5becbcb72185977152700cecab2942aca807fecc3dd54b937f0",
+      "vle": "d1b28303dea802ad87b4484e1196e878e06824850b9a4fe8aa34693439fe87e9",
+      "studentAssessment": "fd5320786328d05af841ee7dd4b5871b9dada3b9fe9d6a3642b2f42635510a6e",
+      "assessments": "8cc738fb88ad760571d6f2a23059bfee0ffcae3bcd830514c9cbd5c6d5a046f1"
+    },
+    "code": {
+      "data.py": "bd7d21450534dbf5f41a26eeb6b5c2f17d10a5e4f72dbcc60c2092ebad9ede68",
+      "model.py": "1b77810160db451124cdcc880d56e1bcc6ec673eea259e66d9e0b9a5f86c053f",
+      "scheduler.py": "4d21207e9db15a553c876a301f6db01f528db17f32f32b2cc16a297548c31c6f",
+      "evaluate.py": "5f324c440da5afae2ad9070f4ad3276d17032e8b50f808a93611b14f5b3a6396",
+      "benchmark.py": "cc277de66d4a6272fff8004b52942f705886c024469e506be6b89f06ebe2e334",
+      "experiment.py": "6b4e87e1160090406e5125a4944591b7e0ff24c365fd31216b21ae0df09c49d8"
+    },
+    "rate": 0.2,
+    "risk_penalty": 0.5
+  },
+  "files": {
+    "reference.json": "b1fe3653fc63f8e4b74b6945854f40c5ad43ec5a9f9e7e3a5b6e1403aee89495",
+    "decisions_local.npz": "4243c08ad0aa6451e181121bfa3aa6001d2301926e5ff1d361170f991a511042",
+    "summary.csv": "0774b65d8309311143585f8be235e120c01fe1920db95c552d06dd8bbbc97b19",
+    "monitor.json": "ff57d659b520273573b5dd2713ebcbe59bd113b53b69b1a52296fb5ce75b65f1",
+    "cohorts.csv": "46e7f3ab3946c4de896fcc072c891b818bf4612b52c21de1e5f6164a164b5bd2",
+    "drift.csv": "0f1ad43b3ca61ba956e4a9f1afe7ecb846a1ebaea0dfdc7925f916ca7adcb8c5",
+    "predictor.json": "e44fa93242dbb1cf847b38eb4631d4c3f7cbccff4238b1e9706abac53b182a2d",
+    "locked.csv": "ff6c97ddeb96e8d285f5b35d0653c380881ed57e7a61beb504518c40f86139f9",
+    "calibration.csv": "672c6e9735ac9e5c5e4135b87feff438ebf240fca3d94e81e1e762baf861bf3b",
+    "module_ranking.csv": "1ee4de813710d63f5cad786396f89da0ed305025eed4c2d3618b95056e4bfe0c",
+    "batches.csv.gz": "bbbe29e03b0bf796b2e422ef5276ca3e8eaa689e1694a4004ff90a4dee483e55",
+    "timings.csv": "ff4b9fc5875ee1b56657ef35ecdbe7f237a6e531ec050e911de0e17e3ddd8d8d",
+    "sensitivity.csv": "cab05f248f5a1c77bd4ab6650d1910992407d1c779af757309f83d8ffd37a1ee",
+    "planner_ms.csv": "c99c712140a7b0b0c5c6cb9373582d0a1a358d6f9c5ba584af4194f4b94afc9f",
+    "split_local.csv": "d15bd25a9c481749d14765e09351a83eb16c893e6a9b51128186ba475d397294",
+    "stability.csv": "13a787385acfcaa72cba0cd1fff082ef8a0cad71f376d4443fb51d4fedd79212",
+    "audit.json": "b7a5c518ee3303c183b51f045769055a8bd12675e69d49de4cb55ec6116359a2"
+  },
+  "seconds": 16.885401879000028
+}
