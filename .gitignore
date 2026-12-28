@@ -1,0 +1,17 @@
+/OULAD/
+/results*/
+/smoke*/
+cache_local/
+*_local*
+*.npz
+*.rar
+*.zip
+.env*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

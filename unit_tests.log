@@ -1,0 +1,22 @@
+test_all_masks_and_costs (test_research.Tests.test_all_masks_and_costs) ... ok
+test_cluster_bootstrap (test_research.Tests.test_cluster_bootstrap) ... ok
+test_complement (test_research.Tests.test_complement) ... ok
+test_drift_bounds (test_research.Tests.test_drift_bounds) ... ok
+test_ensemble_covariance (test_research.Tests.test_ensemble_covariance) ... ok
+test_fallback (test_research.Tests.test_fallback) ... ok
+test_free_feeds (test_research.Tests.test_free_feeds) ... ok
+test_hidden_change (test_research.Tests.test_hidden_change) ... ok
+test_impossible_high_order (test_research.Tests.test_impossible_high_order) ... ok
+test_inclusion_exclusion (test_research.Tests.test_inclusion_exclusion) ... ok
+test_logit_identity (test_research.Tests.test_logit_identity) ... ok
+test_replay (test_research.Tests.test_replay) ... ok
+test_reproducible_delays (test_research.Tests.test_reproducible_delays) ... ok
+test_rounding_and_ties (test_research.Tests.test_rounding_and_ties) ... ok
+test_stability (test_research.Tests.test_stability) ... ok
+test_t_and_holm (test_research.Tests.test_t_and_holm) ... ok
+test_tied_quota (test_research.Tests.test_tied_quota) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.022s
+
+OK
