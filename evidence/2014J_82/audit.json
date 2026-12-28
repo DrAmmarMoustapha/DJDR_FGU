@@ -1,0 +1,40 @@
+{
+  "raw": 32593,
+  "missing_unregistration": 22521,
+  "flags": {
+    "missing_registration": 45,
+    "inconsistent": 102,
+    "invalid_time": 1
+  },
+  "quarantined": 148,
+  "cohort": "2014J",
+  "other_test_overlap_removed": 0,
+  "excluded_nonprotocol_valid": 7783,
+  "excluded_shared_valid": 989,
+  "roles": {
+    "calibration": 1249,
+    "predictor": 4999,
+    "scheduler": 3122,
+    "selection": 631,
+    "test": 11164,
+    "threshold": 628,
+    "validation": 1880
+  },
+  "unique_students": {
+    "calibration": 1233,
+    "predictor": 4932,
+    "scheduler": 3082,
+    "selection": 616,
+    "test": 10581,
+    "threshold": 617,
+    "validation": 1850
+  },
+  "held_out_modules": [
+    "CCC"
+  ],
+  "vle_raw": 10655280,
+  "vle_used": 3402439,
+  "clicks": 12267254,
+  "assessment_duplicates": 0,
+  "submissions": 47037
+}
